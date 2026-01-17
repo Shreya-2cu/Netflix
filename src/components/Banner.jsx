@@ -15,7 +15,7 @@ const Banner = () => {
                 <div className="banner-content">
                     <h1>Unlimited movies, TV Shows, and more.</h1>
                     <p>Watch anywhere, Cancel anytime.</p>
-
+                    
                     <div className="banner-button">
                         <div className="btn btn-play">Get Started</div>
                         <div className="btn btn-info">Learn More</div>
